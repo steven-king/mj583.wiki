@@ -1,6 +1,6 @@
 Open `terminal`
 
-Commands to know
+### Commands to know
 
 ```
 pwd  // print working directory
@@ -27,3 +27,13 @@ Move the folder called current-folder-name to a another directory and rename it 
 ex. `git commit -m "message"`
 
 Git is the app, commit is the command, -m is the parameter for the message and the actual message.
+
+### Helpful Tools
+
+* The `|` (pipe) takes the output from the command on the left, and "pipes" it to the command on the right
+* The `<`  will take and send the input from the file on the right to the program on the left. (I don’t use this often)
+* The `>`  takes the output of the command on the left, then writes it to the command on the right.
+* The `>>`  takes the output of the command on the left, then appends it to the command on the right.
+* The `*` wildcard selects anything in a search.
+* The `grep` command is used to find things. ex. `grep unc *.txt print` will find any text with 'unc' and print it.
+
