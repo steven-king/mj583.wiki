@@ -9,8 +9,11 @@ cd  // change directory
 ls  // list files
 mkdir  // make directory 
 rmdir  // remove directory
-mv
-
+cp  // copy
+mv // move
+less // display data of file or var
+cat  // concatenate the file or data, used to see info
+touch // update a files timestamp or create a new file if not there
 ```
 
 Remember 
