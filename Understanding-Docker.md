@@ -1,5 +1,5 @@
 ## What is Docker?
-A software containerization platform?
+A software containerization platform
 
 ## What is a container?
 > A container image is a lightweight, stand-alone, executable package of a piece of software that includes everything needed to run it: code, runtime, system tools, system libraries, settings.
