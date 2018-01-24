@@ -43,7 +43,8 @@ Disallow: /folder/
 
 User-agent: *
 
-Disallow: /file.html```
+Disallow: /file.html 
+```
 
 ### Read the TOS
 How can you use the data they let you scrape.
