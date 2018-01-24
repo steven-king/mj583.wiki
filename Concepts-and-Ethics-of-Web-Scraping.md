@@ -5,7 +5,7 @@ Sometimes call bots, spiders or scrapers.
 
 It looks and might feel like hacking so we must follow an ethical standard.
 
-### Ethics 
+## Ethics 
 **Is the data considered public or private?**
 What if it is on a government website?
 
@@ -21,7 +21,7 @@ The difference between data scraping and hacking is also about the rule of law. 
 [Best Practices](https://www.promptcloud.com/blog/web-scraping-best-practices)
 
 
-### Respect Robots.txt
+## Respect Robots.txt
 http://domain.com/robots.txt
 Does the site allow it to be scrapped
 
@@ -46,13 +46,13 @@ User-agent: *
 Disallow: /file.html 
 ```
 
-### Read the TOS
+## Read the TOS
 How can you use the data they let you scrape.
 
-### Limit your requests
+## Limit your requests
 Don't hit the site too often. Be kind and respect the servers. Do you need a weekly, daily or hourly update? Rarely by the minute. 
 
-### Scrape off-peak hours 
+## Scrape off-peak hours 
 Respect the server and scrape overnight or when traffic is less.
 Considerations
 [Poynter on Gun Map](http://mediashift.org/2013/02/where-the-journal-news-went-wrong-in-mapping-gun-owners053/)
