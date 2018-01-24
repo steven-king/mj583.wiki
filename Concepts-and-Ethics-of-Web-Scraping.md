@@ -5,6 +5,9 @@ Sometimes call bots, spiders or scrapers.
 
 It looks and might feel like hacking so we must follow an ethical standard.
 
+### What is a Spider?
+Typically, spiders crawl multiple levels of a site. It finds a link a moves deeper on the page. This is the term Scrapy uses.
+
 ## Ethics 
 **Is the data considered public or private?**
 What if it is on a government website?
